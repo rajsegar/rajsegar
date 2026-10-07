@@ -1,60 +1,51 @@
 # Rajsegar Alagarathnam
 
-### Cybersecurity Graduate | Penetration Testing Portfolio | Security Research
+### MSc Cyber Security Graduate | Junior Penetration Testing | Security Research
 
 Sunderland, United Kingdom · [LinkedIn](https://www.linkedin.com/in/rajsegar-alagarathnam/) · [TryHackMe](https://tryhackme.com/p/Rajsegar) · [Medium](https://medium.com/@RajPhantomVector) · [Email](mailto:rajsegar567@gmail.com)
 
 ## About
 
-MSc Cyber Security graduate (Distinction) with over four years of IT operations experience across systems administration, Active Directory, Microsoft 365, endpoint management, and network support. I am developing a practical portfolio in authorised web application testing, vulnerability assessment, Active Directory security, and AI security research.
+MSc Cyber Security graduate with Distinction and over four years of IT operations experience across systems administration, Microsoft 365, Active Directory, endpoint management, and network support.
 
-I am currently preparing for the **Certified Penetration Testing Professional (CPENT)** certification and am open to junior penetration testing, cybersecurity analyst, and security research opportunities in the UK.
+I’m building my cybersecurity portfolio through authorised labs, security projects, and technical write-ups. I’m preparing for the CPENT certification and interested in junior penetration testing and cybersecurity roles in the UK.
 
-## Core Skills
+## Skills and Tools
 
-| Area | Capabilities |
-| --- | --- |
-| **Offensive Security** | Vulnerability assessment, web application testing, OWASP Top 10, network scanning and enumeration, Active Directory security assessment, security reporting |
-| **Security Tooling** | Nmap, Burp Suite, Metasploit, Cobalt Strike, Nessus, OpenVAS, Wireshark, Kali Linux |
-| **Enterprise Technology** | Windows Server, Active Directory, Microsoft 365, Microsoft Intune, VMware, Barracuda appliances, Nagios, Uptime Robot, ServiceNow |
-| **Research Interests** | AI and LLM security, federated learning, adversary simulation, secure system design |
+- **Security:** Web application testing, vulnerability assessment, network enumeration, Active Directory security, security reporting
+- **Tools:** Nmap, Burp Suite, Metasploit, Wireshark, Kali Linux
+- **IT systems:** Windows Server, Active Directory, Microsoft 365, Microsoft Intune, VMware
+- **Research interests:** AI and LLM security, federated learning, secure system design
 
 ## Featured Projects
 
-| Project | Summary |
+| Project | Description |
 | --- | --- |
-| [SME VAPT Framework](https://github.com/rajsegar/A-Comprehensive-Framework-for-Penetration-Testing-and-Vulnerability-Assessment) | MSc project that defines an end-to-end penetration-testing and vulnerability-assessment workflow for SMEs, from scoping and reconnaissance through validation, reporting, and controlled adversary simulation. |
-| [PoisonScope: Detecting Backdoored LLMs](https://github.com/rajsegar/-Capstone-Project-PoisonScope-Detecting-and-Analyzing-Backdoored-LLMs-on-Hugging-Face) | AI security research evaluating a transformer sentiment model against TextFooler and DeepWordBug attacks, with documented mitigations. |
-| [CPENT Project Portfolio](https://github.com/rajsegar/CPENT-project) | Ongoing collection of CPENT study notes, lab methodology, evidence, and practical lessons learned. |
+| [SME VAPT Framework](https://github.com/rajsegar/A-Comprehensive-Framework-for-Penetration-Testing-and-Vulnerability-Assessment) | MSc project covering a penetration-testing and vulnerability-assessment workflow for small and medium-sized businesses. |
+| [CPENT Project Portfolio](https://github.com/rajsegar/CPENT-project) | Study notes, lab methodology, and learning resources for CPENT preparation. |
+| [Vulnerable and Secure Web App Lab](https://github.com/rajsegar/Turning-Google-Antigravity-Into-a-Security-Lab) | An educational project comparing vulnerable web application examples with security fixes. |
+| [PoisonScope](https://github.com/rajsegar/-Capstone-Project-PoisonScope-Detecting-and-Analyzing-Backdoored-LLMs-on-Hugging-Face) | AI security capstone project exploring adversarial testing of language models. |
 
-> Security testing featured in this portfolio is conducted only in authorised environments, labs, and CTF platforms.
+Security testing in my portfolio is limited to authorised labs, CTFs, and systems where I have permission.
 
-## Experience Highlights
+## Experience
 
-**Cybersecurity Researcher - CRAC Learning**<br>
-*AI Security Research | 2025*
+**Intern System Administrator — Vital Hub Innovations Lab**  
+*2022–2023*
 
-- Compared federated-learning frameworks for simulation and enterprise use.
-- Implemented secure federation communications using TLS certificates, authentication keys, mutual TLS, and public-key allowlisting.
+- Supported Active Directory and Microsoft 365 administration, account access, and group policies.
+- Assisted with endpoint management, device compliance, and operational monitoring.
 
-**Intern System Administrator - Vital Hub Innovations Lab**<br>
-*Hybrid | 2022-2023*
+## Training and Independent Learning
 
-- Administered Active Directory and Microsoft 365, including access controls, account lifecycle management, and group policies.
-- Supported endpoint hardening and device compliance with Microsoft Intune, VMware, Barracuda appliances, and operational monitoring.
-
-## Current Development
-
+- Studying AI security and federated-learning frameworks.
+- Developing practical skills in web application testing, vulnerability validation, and remediation reporting.
 - Preparing for the CPENT certification.
-- Deepening practical skills in web application testing, Active Directory attack paths, vulnerability validation, and remediation reporting.
-- Continuing research into AI/LLM security and secure federated learning.
 
-## Highlights
+## Education
 
-- MSc Cyber Security (Distinction), University of Sunderland.
-- TryHackMe: ranked in the top 6% globally.
-- Published technical notes and security write-ups on [Medium](https://medium.com/@RajPhantomVector).
+**MSc Cyber Security, Distinction** — University of Sunderland
 
 ## Contact
 
-I welcome connections with cybersecurity professionals, recruiters, and researchers. You can reach me through [LinkedIn](https://www.linkedin.com/in/rajsegar-alagarathnam/) or [email](mailto:rajsegar567@gmail.com).
+I’m currently seeking junior cybersecurity opportunities in the UK. You can contact me via [LinkedIn](https://www.linkedin.com/in/rajsegar-alagarathnam/) or [email](mailto:rajsegar567@gmail.com).
