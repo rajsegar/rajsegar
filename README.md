@@ -125,7 +125,7 @@ Cardiff Metropolitan University
 ## 📫 Connect With Me
 
 - **LinkedIn:** [rajsegar-alagarathnam](https://www.linkedin.com/in/rajsegar-alagarathnam/)
-- **TryHackMe:** [Rajsegar](https://tryhackme.com/p/Rajsegar)
+- **TryHackMe:** [Rajsegar](https://tryhackme.com/p/ShadowVector)
 - **Medium:** [RajPhantomVector](https://medium.com/@RajPhantomVector)
 - **GitHub:** [rajsegar](https://github.com/rajsegar)
 - **Email:** [rajsegar567@gmail.com](mailto:rajsegar567@gmail.com)
