@@ -1,14 +1,16 @@
 # Rajsegar Alagarathnam
 
-### MSc Cyber Security Graduate | Junior Penetration Testing | Security Research
+### MSc Cyber Security | Junior Penetration Tester | Web & Network Security | Vulnerability Research
 
 Sunderland, United Kingdom · [LinkedIn](https://www.linkedin.com/in/rajsegar-alagarathnam/) · [TryHackMe](https://tryhackme.com/p/Rajsegar) · [Medium](https://medium.com/@RajPhantomVector) · [Email](mailto:rajsegar567@gmail.com)
 
 ## About
 
-MSc Cyber Security graduate with Distinction and over four years of IT operations experience across systems administration, Microsoft 365, Active Directory, endpoint management, and network support.
+MSc Cyber Security graduate with Distinction and 4+ years of IT operations experience. I focus on penetration testing, web application security, vulnerability research and Linux/Windows security.
 
-I’m building my cybersecurity portfolio through authorised labs, security projects, and technical write-ups. I’m preparing for the CPENT certification and interested in junior penetration testing and cybersecurity roles in the UK.
+My GitHub documents authorised penetration-testing labs, custom Python security tooling, vulnerability findings and remediation techniques.
+
+Interested in junior penetration-testing, vulnerability assessment and cybersecurity engineering opportunities.
 
 ## Skills and Tools
 
