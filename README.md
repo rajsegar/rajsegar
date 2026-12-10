@@ -8,7 +8,7 @@
 
 ## 👨‍💻 About Me
 
-I am an **MSc Cyber Security graduate with Distinction** from the University of Sunderland, with over **4 years of experience in IT operations and technical support**.
+I am an **MSc Cyber Security graduate ** from the University of Sunderland, with over **4 years of experience in IT operations and technical support**.
 
 My professional experience includes Active Directory, Microsoft 365, Microsoft Intune, VMware, Windows Server and systems monitoring.
 
