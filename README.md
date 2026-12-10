@@ -2,22 +2,18 @@
 
 ### MSc Cyber Security | Junior Penetration Tester | Web & Network Security | Vulnerability Research
 
-Sunderland, United Kingdom · [LinkedIn](https://www.linkedin.com/in/rajsegar-alagarathnam/) · [TryHackMe](https://tryhackme.com/p/Rajsegar) · [Medium](https://medium.com/@RajPhantomVector) · [Email](mailto:rajsegar567@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/rajsegar-alagarathnam/) · [TryHackMe](https://tryhackme.com/p/Rajsegar) · [Medium](https://medium.com/@RajPhantomVector) · [Email](mailto:rajsegar567@gmail.com)
 
-## About
+## About me
 
-MSc Cyber Security graduate with Distinction and 4+ years of IT operations experience. I focus on penetration testing, web application security, vulnerability research and Linux/Windows security.
+I am an MSc Cyber Security graduate from the University of Sunderland (Distinction), with over four years of IT operations and technical support experience. My work has involved Active Directory, Microsoft 365, Intune, VMware and systems monitoring.
 
-My GitHub documents authorised penetration-testing labs, custom Python security tooling, vulnerability findings and remediation techniques.
+I document authorised penetration-testing labs, security experiments, Python scripting and practical remediation. My focus is on reproducible methodology, clearly evidenced findings and understandable write-ups.
 
-Interested in junior penetration-testing, vulnerability assessment and cybersecurity engineering opportunities.
+Target roles: Junior Penetration Tester · Vulnerability Analyst · Security Consultant · Cybersecurity Engineer
+Opportunities: Sri Lanka-based and remote cybersecurity roles.
 
-## Skills and Tools
 
-- **Security:** Web application testing, vulnerability assessment, network enumeration, Active Directory security, security reporting
-- **Tools:** Nmap, Burp Suite, Metasploit, Wireshark, Kali Linux
-- **IT systems:** Windows Server, Active Directory, Microsoft 365, Microsoft Intune, VMware
-- **Research interests:** AI and LLM security, federated learning, secure system design
 
 ## Featured Projects
 
@@ -30,24 +26,22 @@ Interested in junior penetration-testing, vulnerability assessment and cybersecu
 
 Security testing in my portfolio is limited to authorised labs, CTFs, and systems where I have permission.
 
-## Experience
+## Technical skills
 
-**Intern System Administrator — Vital Hub Innovations Lab**  
-*2022–2023*
+- Security: Web application assessment, network enumeration, vulnerability validation, Linux/Windows privilege escalation labs and reporting
+- Tools: Nmap, Burp Suite, Metasploit, Wireshark, Gobuster, Kali Linux
+- Automation: Python and Bash for repeatable lab exercises
+- Infrastructure: Windows Server, Active Directory, Microsoft 365, Intune, VMware
+- Research interests: LLM/AI security and secure system design
 
-- Supported Active Directory and Microsoft 365 administration, account access, and group policies.
-- Assisted with endpoint management, device compliance, and operational monitoring.
+## Experience and education
 
-## Training and Independent Learning
-
-- Studying AI security and federated-learning frameworks.
-- Developing practical skills in web application testing, vulnerability validation, and remediation reporting.
-- Preparing for the CPENT certification.
-
-## Education
-
-**MSc Cyber Security, Distinction** — University of Sunderland
+- 4+ years — IT operations and technical support
+- MSc Cyber Security (Distinction) — University of Sunderland
+- BSc (Hons) Business Information Systems — Cardiff Metropolitan University
 
 ## Contact
 
-I’m currently seeking junior cybersecurity opportunities in the UK. You can contact me via [LinkedIn](https://www.linkedin.com/in/rajsegar-alagarathnam/) or [email](mailto:rajsegar567@gmail.com).
+ [LinkedIn](https://www.linkedin.com/in/rajsegar-alagarathnam/) or [email](mailto:rajsegar567@gmail.com)
+
+ All offensive-security demonstrations are from authorised labs or approved testing environments.
